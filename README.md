@@ -57,6 +57,6 @@
 ---
 
 <div align="center">
-  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Thietbui-2811&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Thietbui-2811&layout=compact&langs_count=8&theme=tokyonight&hide=jupyter%20notebook,html,css,tex" alt="Top Languages" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=Bùi Công Thiệt&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Bùi Công Thiệt&layout=compact&langs_count=8&theme=tokyonight&hide=jupyter%20notebook,html,css,tex" alt="Top Languages" />
 </div>
