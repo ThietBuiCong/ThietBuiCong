@@ -82,7 +82,6 @@ class BuiCongThiet:
   <br/><br/>
   <img src="https://streak-stats.demolab.com?user=ThietBuiCong&theme=tokyonight&border=FF0055&ring=00F0FF&fire=FF0055&currStreakLabel=00F0FF" alt="GitHub Streak" />
   <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ThietBuiCong&bg_color=090d16&color=00f0ff&line=ff0055&point=ffe600&area=true&hide_border=true" width="100%" alt="Activity Graph" />
 </div>
 
 ## 🐍 `// DATA_STREAM`
